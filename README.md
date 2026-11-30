@@ -21,6 +21,17 @@ flowchart TD
 - The motor-controller design includes a schematic, routed board, 3D render, Gerbers and a bill of materials.
 - The separate pump PCB prototype uses soil moisture to decide when to switch the pump. The image shows the KiCad motor-board render.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 DevKitC-32E | Controller footprint on the motor-board design | RefDes U4 |
+| L298N | Motor driver on the motor-board schematic | RefDes U5, Multiwatt-15 footprint |
+| MP1584 power modules | Provide the logic and GSM module supply rails | Refs U1 and U2 in the schematic and BOM |
+| Parallel LCD and keypad headers | Connect local display and controls | Motor-board design interfaces |
+| GSM/4G header | Breaks out a serial communication module interface | RefDes CN1 |
+| Soil moisture sensor and pump interface | Provide the input and output for the separate tubewell prototype | Separate prototype from the pictured motor board |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -43,3 +54,24 @@ flowchart TD
 ## Configuration notes
 
 - Pin source: Proteus_Wiring_Pin_Table.csv, SHA-256 prefix 21defbec82ac. This is the motor-board design reference, separate from the tubewell pump PCB.
+
+## Release notes
+
+- The design package includes the motor-board circuit, routed layout and BOM. The separate tubewell prototype is documented in the project description.
+
+## Source files
+
+- [source/design/Motor_PCB.kicad_pcb](source/design/Motor_PCB.kicad_pcb)
+- [source/design/Motor_PCB.kicad_sch](source/design/Motor_PCB.kicad_sch)
+- [source/design/Motor_PCB_Final_BOM.csv](source/design/Motor_PCB_Final_BOM.csv)
+
+## Project images
+
+![KiCad isometric rendering of the motor PCB.](assets/images/motor-board-3d-render.webp)
+*KiCad isometric rendering of the motor PCB.*
+
+![KiCad top rendering showing the motor PCB layout and component positions.](assets/images/motor-board-top-render.webp)
+*KiCad top rendering showing the motor PCB layout and component positions.*
+
+![Top view of the original KiCad motor-controller board design.](assets/motor-pcb-top.webp)
+*Top view of the original KiCad motor-controller board design.*
