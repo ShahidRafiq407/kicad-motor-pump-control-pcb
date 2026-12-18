@@ -2,7 +2,7 @@
 
 KiCad board work covering a motor-controller PCB and a separate soil-moisture prototype for automatic tubewell pump switching.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete KiCad Motor and Pump Control PCB Work guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/kicad-motor-and-pump-control-pcb-work/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete KiCad Motor and Pump Control PCB Work guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/kicad-pcb-design/).
 
 ![KiCad isometric render of the motor-control board](assets/project.webp)
 
